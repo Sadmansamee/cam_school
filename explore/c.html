@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>C · Ruled khata</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--page:#fbfcff;--rule:#c4d3ea;--margin:#d7343a;--ink:#1b2340;--ink-2:#4a5270;
+  --f:"Bricolage Grotesque", system-ui, "Segoe UI", Roboto, Arial, sans-serif}
+*{box-sizing:border-box;margin:0}
+body{font-family:var(--f);font-optical-sizing:auto;color:var(--ink);font-size:1.125rem;line-height:32px;
+  background:linear-gradient(90deg,transparent calc(clamp(40px,8vw,120px) - 1px),var(--margin) 0 calc(clamp(40px,8vw,120px) + 1px),transparent 0),
+  repeating-linear-gradient(transparent 0 31px,var(--rule) 31px 32px),var(--page)}
+.wrap{padding:32px clamp(20px,5vw,72px) 0 calc(clamp(40px,8vw,120px) + clamp(20px,3vw,48px));min-height:100svh}
+nav{display:flex;align-items:center;gap:14px;height:64px}
+nav img{width:48px;height:48px}
+nav ul{margin-left:auto;display:flex;gap:28px;list-style:none;padding:0;font-weight:600}
+nav a{color:var(--ink);text-decoration:none}
+.date{margin-top:64px;color:var(--margin);font-weight:600}
+h1{font-weight:800;font-size:clamp(2.6rem,1rem + 6vw,6.4rem);line-height:1;letter-spacing:-.03em;margin-top:32px;max-width:13ch}
+.under{display:block;width:min(560px,80%);height:28px;margin-top:6px}
+.under path{stroke:var(--margin);stroke-width:5;fill:none;stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:0}
+@media (prefers-reduced-motion:no-preference){.under path{animation:draw 1.4s .3s cubic-bezier(.2,.8,.2,1) both}}
+@keyframes draw{from{stroke-dashoffset:1}}
+.sub{margin-top:32px;max-width:40ch;color:var(--ink-2);font-size:1.25rem}
+.btn{display:inline-block;margin-top:32px;background:var(--ink);color:#fff;text-decoration:none;font-weight:700;padding:12px 22px;border-radius:2px;border:1px solid transparent}
+.btn span{font-variant-numeric:tabular-nums;color:#ffc9cb}
+.next{margin-top:96px;padding-bottom:96px}
+.next h2{font-size:2.4rem;line-height:64px}
+.next ol{padding-left:1.2em}
+@media (max-width:720px){nav ul{display:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav><img src="cam_logo.png" alt="Cambridge Regional School crest" width="48" height="48"><strong>Cambridge Regional School</strong><ul><li><a href="#">Home</a></li><li><a href="#">Leadership</a></li><li><a href="#">Contact</a></li></ul></nav>
+  <p class="date">Khidirpur, Kuliarchar · since 2009</p>
+  <h1>An international school in British and Canadian curricula</h1>
+  <svg class="under" viewBox="0 0 560 28" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M4 18 C120 6 260 24 380 12 S520 10 556 16"/></svg>
+  <p class="sub">On our permanent campus in Kishoreganj, with an office in Uttara, Dhaka.</p>
+  <a class="btn" href="tel:+8801715199377">Call the school <span>01715 199 377</span></a>
+  <section class="next"><h2>What we teach for</h2><ol><li>Intellectual curiosity</li><li>Critical thinking</li><li>Character</li></ol></section>
+</div>
+</body>
+</html>

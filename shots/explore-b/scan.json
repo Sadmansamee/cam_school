@@ -1,0 +1,63 @@
+[
+  {
+    "w": 390,
+    "fails": [],
+    "warns": [
+      "No action in the first 390×844 screen (outside the nav). The one action should be visible without scrolling.",
+      "Marketing cliché: \"world-class\". Is there a more specific way to say it?"
+    ],
+    "facts": {
+      "fonts": {
+        "Hanken Grotesk": "68%",
+        "Bodoni Moda": "32%"
+      },
+      "sizes": [
+        41.6,
+        28.8,
+        19.2,
+        18.4,
+        18
+      ],
+      "body": 18.6,
+      "hues": [
+        210,
+        30
+      ],
+      "boxes": 4,
+      "cardGrids": 0,
+      "defaultIcons": 0
+    }
+  },
+  {
+    "w": 1440,
+    "fails": [],
+    "warns": [
+      "Display type with default or positive tracking: 48px \"What we teach for\". Big type usually wants -1% to -4%.",
+      "No action in the first 1440×900 screen (outside the nav). The one action should be visible without scrolling.",
+      "Marketing cliché: \"world-class\". Is there a more specific way to say it?"
+    ],
+    "facts": {
+      "fonts": {
+        "Hanken Grotesk": "70%",
+        "Bodoni Moda": "30%"
+      },
+      "sizes": [
+        88,
+        48,
+        19.2,
+        18.4,
+        18,
+        15.2
+      ],
+      "body": 18.6,
+      "hues": [
+        210,
+        30
+      ],
+      "boxes": 4,
+      "cardGrids": 0,
+      "defaultIcons": 0,
+      "focusStops": 4
+    }
+  }
+]

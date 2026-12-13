@@ -1,0 +1,57 @@
+[
+  {
+    "w": 390,
+    "fails": [],
+    "warns": [
+      "No action in the first 390×844 screen (outside the nav). The one action should be visible without scrolling.",
+      "Marketing cliché: \"world-class\". Is there a more specific way to say it?"
+    ],
+    "facts": {
+      "fonts": {
+        "Archivo": "100%"
+      },
+      "sizes": [
+        38.4,
+        28.8,
+        18,
+        16.8,
+        15.2
+      ],
+      "body": 17.5,
+      "hues": [],
+      "boxes": 2,
+      "cardGrids": 0,
+      "defaultIcons": 0
+    }
+  },
+  {
+    "w": 1440,
+    "fails": [
+      "Text over an image or gradient fails contrast on part of its ground (2.52:1, needs 4.5): \"An international school on our permanent\". Add a scrim, move it, or change the ink.",
+      "Text over an image or gradient fails contrast on part of its ground (4.22:1, needs 4.5): \"Find the campus\". Add a scrim, move it, or change the ink."
+    ],
+    "warns": [
+      "Display type with default or positive tracking: 48px \"What we teach for\". Big type usually wants -1% to -4%.",
+      "No action in the first 1440×900 screen (outside the nav). The one action should be visible without scrolling.",
+      "Marketing cliché: \"world-class\". Is there a more specific way to say it?"
+    ],
+    "facts": {
+      "fonts": {
+        "Archivo": "100%"
+      },
+      "sizes": [
+        96,
+        48,
+        20.8,
+        18,
+        15.2
+      ],
+      "body": 19.2,
+      "hues": [],
+      "boxes": 2,
+      "cardGrids": 0,
+      "defaultIcons": 0,
+      "focusStops": 5
+    }
+  }
+]

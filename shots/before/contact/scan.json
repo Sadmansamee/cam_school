@@ -1,0 +1,66 @@
+[
+  {
+    "w": 390,
+    "fails": [],
+    "warns": [
+      "Default-reach font: Inter, Playfair Display. If DIRECTION.md does not say why this face and not another, it is the default talking.",
+      "10 of 10 text blocks are centred. Centred everything is the template look; left-aligned reads and scans better.",
+      "Icon + heading + paragraph card grid: 4 cards \"Head Office…\". The most generated section on the web. Could it be a list, a table, a demo, or one strong example?",
+      "No visible <h1>."
+    ],
+    "facts": {
+      "fonts": {
+        "Inter": "90%",
+        "Playfair Display": "10%"
+      },
+      "sizes": [
+        35.2,
+        24,
+        20.8,
+        16,
+        15.2,
+        13.6
+      ],
+      "body": null,
+      "hues": [
+        210
+      ],
+      "boxes": 8,
+      "cardGrids": 1,
+      "defaultIcons": 0
+    }
+  },
+  {
+    "w": 1440,
+    "fails": [],
+    "warns": [
+      "Default-reach font: Inter, Playfair Display. If DIRECTION.md does not say why this face and not another, it is the default talking.",
+      "Display type with default or positive tracking: 48px \"Get in Touch\". Big type usually wants -1% to -4%.",
+      "10 of 11 text blocks are centred. Centred everything is the template look; left-aligned reads and scans better.",
+      "Icon + heading + paragraph card grid: 4 cards \"Head Office…\". The most generated section on the web. Could it be a list, a table, a demo, or one strong example?",
+      "No visible <h1>."
+    ],
+    "facts": {
+      "fonts": {
+        "Inter": "90%",
+        "Playfair Display": "10%"
+      },
+      "sizes": [
+        48,
+        24,
+        20.8,
+        16,
+        15.2,
+        13.6
+      ],
+      "body": null,
+      "hues": [
+        210
+      ],
+      "boxes": 6,
+      "cardGrids": 1,
+      "defaultIcons": 0,
+      "focusStops": 11
+    }
+  }
+]

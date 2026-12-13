@@ -1,0 +1,81 @@
+[
+  {
+    "w": 390,
+    "fails": [
+      "Contrast below WCAG AA: 3.54:1 17.6px \"Start Your Journey\"; 3.82:1 17.6px \"Meet Our Leadership\"",
+      "Slop copy: \"empower\", \"world-class\", \"your journey\". Say what the product does, in the customer's words."
+    ],
+    "warns": [
+      "Default-reach font: Inter, Playfair Display. If DIRECTION.md does not say why this face and not another, it is the default talking.",
+      "Display type with default or positive tracking: 40px \"A Tradition of Excellenc\". Big type usually wants -1% to -4%.",
+      "12 of 15 text blocks are centred. Centred everything is the template look; left-aligned reads and scans better.",
+      "Icon + heading + paragraph card grid: 3 cards \"Academic Excellence…\". The most generated section on the web. Could it be a list, a table, a demo, or one strong example?"
+    ],
+    "facts": {
+      "fonts": {
+        "Inter": "88%",
+        "Playfair Display": "12%"
+      },
+      "sizes": [
+        48,
+        40,
+        35.2,
+        24,
+        22.4,
+        17.6,
+        16,
+        15.2,
+        13.6
+      ],
+      "body": 17.2,
+      "hues": [
+        210,
+        30
+      ],
+      "boxes": 11,
+      "cardGrids": 1,
+      "defaultIcons": 0
+    }
+  },
+  {
+    "w": 1440,
+    "fails": [
+      "Contrast below WCAG AA: 3.54:1 17.6px \"Start Your Journey\"; 3.82:1 17.6px \"Meet Our Leadership\"",
+      "Slop copy: \"empower\", \"world-class\", \"your journey\". Say what the product does, in the customer's words."
+    ],
+    "warns": [
+      "Default-reach font: Inter, Playfair Display. If DIRECTION.md does not say why this face and not another, it is the default talking.",
+      "Lines too long to read comfortably (aim for 45 to 75): ~141 chars/line \"Since 2009, we have been\"",
+      "Display type with default or positive tracking: 48px \"Why Choose Us?\"; 40px \"A Tradition of Excellenc\". Big type usually wants -1% to -4%.",
+      "12 of 16 text blocks are centred. Centred everything is the template look; left-aligned reads and scans better.",
+      "Icon + heading + paragraph card grid: 3 cards \"Academic Excellence…\". The most generated section on the web. Could it be a list, a table, a demo, or one strong example?"
+    ],
+    "facts": {
+      "fonts": {
+        "Inter": "88%",
+        "Playfair Display": "12%"
+      },
+      "sizes": [
+        56,
+        48,
+        40,
+        24,
+        22.4,
+        17.6,
+        16,
+        15.2,
+        13.6
+      ],
+      "body": 17.2,
+      "hues": [
+        210,
+        30
+      ],
+      "boxes": 9,
+      "cardGrids": 1,
+      "centeredHero": true,
+      "defaultIcons": 0,
+      "focusStops": 7
+    }
+  }
+]

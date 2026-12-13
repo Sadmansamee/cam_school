@@ -1,0 +1,74 @@
+[
+  {
+    "w": 390,
+    "fails": [
+      "Text over an image or gradient fails contrast on part of its ground (3.70:1, needs 4.5): \"Chairperson\". Add a scrim, move it, or change the ink."
+    ],
+    "warns": [
+      "Default-reach font: Inter, Playfair Display. If DIRECTION.md does not say why this face and not another, it is the default talking.",
+      "10 of 10 text blocks are centred. Centred everything is the template look; left-aligned reads and scans better.",
+      "No visible <h1>."
+    ],
+    "facts": {
+      "fonts": {
+        "Inter": "76%",
+        "Playfair Display": "24%"
+      },
+      "sizes": [
+        35.2,
+        24,
+        22.4,
+        16,
+        15.2,
+        13.6
+      ],
+      "body": null,
+      "hues": [
+        210,
+        30
+      ],
+      "boxes": 11,
+      "cardGrids": 0,
+      "defaultIcons": 0
+    }
+  },
+  {
+    "w": 1440,
+    "fails": [
+      "Text over an image or gradient fails contrast on part of its ground (3.70:1, needs 4.5): \"Chairperson\". Add a scrim, move it, or change the ink.",
+      "Text over an image or gradient fails contrast on part of its ground (3.72:1, needs 4.5): \"Managing Director\". Add a scrim, move it, or change the ink.",
+      "Text over an image or gradient fails contrast on part of its ground (3.70:1, needs 4.5): \"Finance Director & Principal\". Add a scrim, move it, or change the ink.",
+      "Text over an image or gradient fails contrast on part of its ground (3.70:1, needs 4.5): \"Executive Member & Vice Principal\". Add a scrim, move it, or change the ink."
+    ],
+    "warns": [
+      "Default-reach font: Inter, Playfair Display. If DIRECTION.md does not say why this face and not another, it is the default talking.",
+      "Display type with default or positive tracking: 48px \"Board of Management\". Big type usually wants -1% to -4%.",
+      "10 of 11 text blocks are centred. Centred everything is the template look; left-aligned reads and scans better.",
+      "7 of 9 boxes share one 15px radius. The radius should vary with the object's size and role.",
+      "No visible <h1>."
+    ],
+    "facts": {
+      "fonts": {
+        "Inter": "77%",
+        "Playfair Display": "23%"
+      },
+      "sizes": [
+        48,
+        24,
+        22.4,
+        16,
+        15.2,
+        13.6
+      ],
+      "body": null,
+      "hues": [
+        210,
+        30
+      ],
+      "boxes": 9,
+      "cardGrids": 0,
+      "defaultIcons": 0,
+      "focusStops": 5
+    }
+  }
+]

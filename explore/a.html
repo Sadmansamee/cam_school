@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A · Haor at first light</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap" rel="stylesheet">
+<style>
+:root{
+  color-scheme: light;
+  --sky:#f4d7b4; --sky-2:#f8e6cf;
+  --ink:#14213d; --ink-2:#3a4560;
+  --f:"Archivo", system-ui, "Segoe UI", Roboto, Arial, sans-serif;
+}
+*{box-sizing:border-box;margin:0}
+body{font-family:var(--f);color:var(--ink);background:var(--sky-2);font-size:1.125rem;line-height:1.55}
+.hero{position:relative;min-height:100svh;display:grid;grid-template-rows:auto 1fr;overflow:hidden;background:var(--sky)}
+.scene{position:absolute;inset:auto 0 0 0;height:56%;width:100%}
+nav{position:relative;z-index:2;display:flex;align-items:center;gap:14px;padding:22px clamp(20px,5vw,72px)}
+nav img{width:52px;height:52px}
+nav .name{font-weight:700;font-stretch:110%;font-size:.95rem}
+nav ul{margin-left:auto;display:flex;gap:28px;list-style:none;padding:0;font-weight:600;font-size:.95rem}
+nav a{color:var(--ink);text-decoration:none}
+.copy{position:relative;z-index:2;padding:clamp(20px,5vh,64px) clamp(20px,5vw,72px);max-width:1120px}
+h1{font-stretch:125%;font-weight:850;font-size:clamp(2.4rem,1rem + 5.6vw,6rem);line-height:.96;letter-spacing:-.02em;text-wrap:balance}
+.sub{margin-top:22px;font-size:clamp(1.05rem,.9rem + .5vw,1.3rem);max-width:38ch;color:var(--ink-2)}
+.act{margin-top:28px;display:flex;flex-wrap:wrap;align-items:center;gap:22px}
+.btn{display:inline-flex;align-items:center;gap:12px;background:var(--ink);color:#fff;text-decoration:none;font-weight:700;padding:16px 26px;border-radius:4px;font-stretch:110%;border:1px solid transparent}
+.btn span{font-variant-numeric:tabular-nums;color:#ffd0b3}
+.link{color:var(--ink);font-weight:600}
+.boat{animation:drift 38s cubic-bezier(.45,.05,.55,.95) infinite alternate}
+@keyframes drift{from{transform:translateX(-140px)}to{transform:translateX(160px)}}
+@media (prefers-reduced-motion:reduce){.boat{animation:none}}
+.next{padding:96px clamp(20px,5vw,72px)}
+.next h2{font-stretch:115%;font-size:clamp(1.8rem,1.2rem + 2vw,3rem);line-height:1.05;max-width:20ch}
+.next p{margin-top:18px;max-width:58ch;color:var(--ink-2)}
+@media (max-width:720px){nav ul{display:none}.scene{height:40%}}
+</style>
+</head>
+<body>
+<header class="hero">
+  <nav>
+    <img src="cam_logo.png" alt="Cambridge Regional School crest" width="52" height="52">
+    <span class="name">Cambridge Regional School</span>
+    <ul><li><a href="#">Home</a></li><li><a href="#">Leadership</a></li><li><a href="#">Contact</a></li></ul>
+  </nav>
+  <div class="copy">
+    <h1>British and Canadian curricula, taught in Kuliarchar since 2009</h1>
+    <p class="sub">An international school on our permanent campus in Khidirpur, Kishoreganj, with an office in Uttara, Dhaka.</p>
+    <div class="act">
+      <a class="btn" href="tel:+8801715199377">Call the school <span>01715 199 377</span></a>
+      <a class="link" href="#">Find the campus</a>
+    </div>
+  </div>
+  <svg class="scene" viewBox="0 0 1440 520" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+    <defs><pattern id="h" width="8" height="7" patternUnits="userSpaceOnUse"><path d="M0 3.5h8" stroke="#3f5a68" stroke-width="1.1" opacity=".55"/></pattern></defs>
+    <circle cx="1080" cy="150" r="78" fill="#e2632a"/>
+    <rect x="0" y="150" width="1440" height="370" fill="#f4d7b4"/>
+    <path d="M0 196 C80 186 120 176 170 180 S260 168 300 178 380 172 430 182 L520 186 C560 176 610 170 660 178 L760 184 900 182 C960 172 1010 168 1060 176 S1180 170 1230 182 1340 178 1440 184 V214 H0Z" fill="#2c3b45"/>
+    <rect x="0" y="212" width="1440" height="308" fill="#a9bcc2"/>
+    <rect x="0" y="212" width="1440" height="308" fill="url(#h)"/>
+    <path d="M1010 230 h140 M1030 248 h100 M1050 266 h60 M1062 284 h36" stroke="#f08a52" stroke-width="3" stroke-linecap="round" opacity=".8"/>
+    <g class="boat"><g transform="translate(520 300)">
+      <path d="M-90 24 Q0 46 96 24 L84 36 Q0 54 -80 36Z" fill="#14213d"/>
+      <path d="M-6 22 V-70 Q34 -30 46 18Z" fill="#14213d"/>
+    </g></g>
+  </svg>
+</header>
+<section class="next">
+  <h2>What we teach for</h2>
+  <p>A world-class education close to home: intellectual curiosity, critical thinking and character, so students leave ready for university anywhere.</p>
+</section>
+</body>
+</html>

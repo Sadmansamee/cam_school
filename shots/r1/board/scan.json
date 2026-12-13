@@ -1,0 +1,107 @@
+[
+  {
+    "w": 390,
+    "fails": [],
+    "warns": [
+      "No action in the first 390×844 screen (outside the nav). The one action should be visible without scrolling."
+    ],
+    "facts": {
+      "fonts": {
+        "Archivo": "100%"
+      },
+      "sizes": [
+        36,
+        22,
+        20,
+        19.2,
+        18,
+        16,
+        15
+      ],
+      "body": 19.2,
+      "hues": [],
+      "boxes": 4,
+      "cardGrids": 0,
+      "defaultIcons": 0
+    }
+  },
+  {
+    "w": 768,
+    "fails": [],
+    "warns": [
+      "No action in the first 768×1024 screen (outside the nav). The one action should be visible without scrolling."
+    ],
+    "facts": {
+      "fonts": {
+        "Archivo": "100%"
+      },
+      "sizes": [
+        46.848,
+        22.912,
+        22,
+        19.2,
+        18,
+        16,
+        15
+      ],
+      "body": 19.2,
+      "hues": [],
+      "boxes": 4,
+      "cardGrids": 0,
+      "defaultIcons": 0
+    }
+  },
+  {
+    "w": 1280,
+    "fails": [],
+    "warns": [
+      "No action in the first 1280×900 screen (outside the nav). The one action should be visible without scrolling."
+    ],
+    "facts": {
+      "fonts": {
+        "Archivo": "100%"
+      },
+      "sizes": [
+        65.28,
+        27.52,
+        22,
+        19.2,
+        18,
+        16,
+        15
+      ],
+      "body": 19.2,
+      "hues": [],
+      "boxes": 4,
+      "cardGrids": 0,
+      "defaultIcons": 0
+    }
+  },
+  {
+    "w": 1440,
+    "fails": [],
+    "warns": [
+      "No action in the first 1440×900 screen (outside the nav). The one action should be visible without scrolling."
+    ],
+    "facts": {
+      "fonts": {
+        "Archivo": "100%"
+      },
+      "sizes": [
+        68,
+        28,
+        22,
+        19.2,
+        18,
+        16,
+        15
+      ],
+      "body": 19.2,
+      "hues": [],
+      "boxes": 4,
+      "cardGrids": 0,
+      "defaultIcons": 0,
+      "focusStops": 6
+    }
+  }
+]

@@ -1,0 +1,45 @@
+[
+  {
+    "w": 390,
+    "fails": [],
+    "warns": [],
+    "facts": {
+      "fonts": {
+        "Bricolage Grotesque": "100%"
+      },
+      "sizes": [
+        41.6,
+        38.4,
+        20,
+        18
+      ],
+      "body": 20,
+      "hues": [],
+      "boxes": 0,
+      "cardGrids": 0,
+      "defaultIcons": 0
+    }
+  },
+  {
+    "w": 1440,
+    "fails": [],
+    "warns": [],
+    "facts": {
+      "fonts": {
+        "Bricolage Grotesque": "100%"
+      },
+      "sizes": [
+        102.4,
+        38.4,
+        20,
+        18
+      ],
+      "body": 20,
+      "hues": [],
+      "boxes": 0,
+      "cardGrids": 0,
+      "defaultIcons": 0,
+      "focusStops": 4
+    }
+  }
+]

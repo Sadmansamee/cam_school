@@ -1,0 +1,26 @@
+[
+  {
+    "w": 1200,
+    "fails": [
+      "No <meta name=\"viewport\">. Phones will render the desktop layout zoomed out."
+    ],
+    "warns": [
+      "No action in the first 1200×630 screen (outside the nav). The one action should be visible without scrolling."
+    ],
+    "facts": {
+      "fonts": {
+        "Archivo": "100%"
+      },
+      "sizes": [
+        70,
+        26
+      ],
+      "body": null,
+      "hues": [],
+      "boxes": 0,
+      "cardGrids": 0,
+      "defaultIcons": 0,
+      "focusStops": 0
+    }
+  }
+]
