@@ -86,19 +86,35 @@ p { text-wrap: pretty; }
 
 .scene { width: 100%; height: clamp(220px, 34vw, 540px); margin-top: calc(-1 * clamp(40px, 8vw, 116px)); }
 .page-scene { display: block; width: 100%; height: clamp(120px, 13vw, 190px); }
+/* hero motion: sunrise on load, then slow ambient loops */
 .scene .boat { animation: drift 40s cubic-bezier(.45,.05,.55,.95) infinite alternate; }
-.scene .glint { transform-box: fill-box; transform-origin: center; }
+.scene .glint, .scene .bird, .scene .flag, .scene .sun { transform-box: fill-box; }
+.scene .glint { transform-origin: center; }
+.scene .flag { transform-origin: left center; }
 @keyframes drift { from { transform: translateX(-220px); } to { transform: translateX(260px); } }
 @keyframes drift-sm { from { transform: translateX(-60px); } to { transform: translateX(200px); } }
-@keyframes rise { from { transform: translateY(96px); } to { transform: translateY(0); } }
-@keyframes glint { from { transform: scaleX(.15); opacity: .25; } to { transform: scaleX(1); opacity: .95; } }
-@supports (animation-timeline: scroll()) {
-  @media (prefers-reduced-motion: no-preference) {
-    .scene .sun { animation: rise linear both; animation-timeline: scroll(root); animation-range: 0 600px; }
-    .scene .glint { animation: glint linear both; animation-timeline: scroll(root); animation-range: 0 600px; }
+@keyframes sunrise { from { transform: translateY(110px); } to { transform: translateY(0); } }
+@keyframes glow { 0%,100% { transform: scale(1); } 50% { transform: scale(1.03); } }
+@keyframes shimmer { 0%,100% { transform: scaleX(1); opacity: .95; } 50% { transform: scaleX(.6); opacity: .45; } }
+@keyframes bob { 0%,100% { transform: translateY(0) rotate(0); } 50% { transform: translateY(5px) rotate(-1.2deg); } }
+@keyframes fly { from { transform: translate(-60px,10px); } to { transform: translate(420px,-30px); } }
+@keyframes flap { 0%,100% { transform: scaleY(1); } 50% { transform: scaleY(-.5); } }
+@keyframes wave { 0%,100% { transform: skewY(0) scaleX(1); } 50% { transform: skewY(6deg) scaleX(.9); } }
+@keyframes fade-up { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: no-preference) {
+  .scene .sunrise { animation: sunrise 2.6s cubic-bezier(.2,.7,.2,1) both; }
+  .scene .sun { transform-origin: center; animation: glow 6s ease-in-out 2.6s infinite; }
+  .scene .glint { animation: shimmer 4.5s ease-in-out infinite; }
+  .scene .g2 { animation-delay: -1.1s; } .scene .g3 { animation-delay: -2.2s; } .scene .g4 { animation-delay: -3.3s; }
+  .scene .bob { animation: bob 5s ease-in-out infinite; }
+  .scene .birds { animation: fly 28s linear infinite; }
+  .scene .bird { transform-origin: center; animation: flap .9s ease-in-out infinite; }
+  .scene .b2 { animation-duration: .8s; animation-delay: -.3s; } .scene .b3 { animation-duration: 1s; animation-delay: -.6s; }
+  .scene .flag { animation: wave 2.4s ease-in-out infinite; }
+  @supports (animation-timeline: view()) {
+    .reveal { animation: fade-up linear both; animation-timeline: view(); animation-range: entry 0% entry 60%; }
   }
 }
-@media (prefers-reduced-motion: reduce) { .scene .boat { animation: none; } }
 
 /* ---------- sections ---------- */
 .band { padding: var(--s8) var(--pad); }
@@ -113,10 +129,38 @@ p { text-wrap: pretty; }
 .split { display: grid; grid-template-columns: 5fr 7fr; gap: var(--s6) var(--s7); align-items: start; }
 
 .aims { list-style: none; padding: 0; border-top: 2px solid var(--ink); }
-.aims li { padding: var(--s5) 0; border-bottom: 1px solid var(--rule); display: grid; grid-template-columns: 15ch 1fr; gap: var(--s4); }
+.aims li { padding: var(--s5) 0; border-bottom: 1px solid var(--rule); display: grid; grid-template-columns: 19ch 1fr; gap: var(--s4); }
 .aims h3 { font-size: var(--t-h3); font-weight: 750; line-height: 1.2; }
 .aims p { color: var(--ink-2); max-width: 46ch; }
 .fact { margin-top: var(--s6); font-weight: 600; }
+
+/* facts strip */
+.facts { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); gap: var(--s5); }
+.facts li { min-width: 0; display: flex; flex-direction: column; gap: var(--s2); border-left: 2px solid var(--sun); padding-left: var(--s4); }
+.facts .fig { font-family: var(--f-head); font-size: clamp(1.8rem, 1.2rem + 2vw, 3rem); font-weight: 700; line-height: 1; letter-spacing: -0.015em; color: var(--on-bank); font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
+.facts li > span:last-child { color: var(--on-bank-2); font-size: 1rem; }
+
+/* curricula */
+.curricula { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: var(--s6); margin-top: var(--s7); }
+.curricula article { border-top: 2px solid var(--ink); padding-top: var(--s5); }
+.curricula h3 { font-size: var(--t-h3); margin: var(--s4) 0 var(--s3); }
+.curricula p { color: var(--ink-2); max-width: 46ch; }
+.note { margin-top: var(--s6); font-weight: 600; }
+.ico { width: 44px; height: 44px; fill: none; stroke: var(--sun-ink); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; flex: none; }
+.aims h3 { display: flex; align-items: center; gap: var(--s3); }
+.aims .ico { width: 32px; height: 32px; }
+
+/* enrol steps */
+.steps { list-style: none; padding: 0; counter-reset: step; display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: var(--s6); margin-top: var(--s7); }
+.steps li { counter-increment: step; border-top: 2px solid var(--ink); padding-top: var(--s5); }
+.steps li::before { content: counter(step); display: grid; place-items: center; width: 44px; height: 44px; border-radius: 50%; background: var(--sun); color: #fff; font-family: var(--f-head); font-weight: 700; font-size: 1.25rem; margin-bottom: var(--s4); }
+.steps h3 { font-size: var(--t-h3); margin-bottom: var(--s3); }
+.steps p { color: var(--ink-2); max-width: 36ch; }
+@media (max-width: 860px) {
+  .facts { grid-template-columns: repeat(2, minmax(0,1fr)); gap: var(--s6) var(--s5); }
+  .curricula, .steps { grid-template-columns: 1fr; }
+}
+@media (max-width: 480px) { .facts { grid-template-columns: 1fr; } }
 
 /* people (home preview + leadership page) */
 .people { list-style: none; padding: 0; }
@@ -191,3 +235,5 @@ p { text-wrap: pretty; }
   .btn { border-color: ButtonText; }
   .scene, .foot-scene, .page-scene { forced-color-adjust: none; }
 }
+
+@media (prefers-reduced-motion: reduce) { .scene .boat { animation: none; } }

@@ -39,7 +39,7 @@
       </div>
     </div>
 
-    <svg class="scene" viewBox="0 0 1440 460" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Illustration: the sun rising over the haor wetlands of Kishoreganj, a boat crossing the water">
+    <svg class="scene" viewBox="0 0 1440 460" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Illustration: sunrise over the haor wetlands of Kishoreganj, with the school on the far bank, birds overhead and a boat crossing the water">
       <defs>
         <pattern id="water" width="8" height="7" patternUnits="userSpaceOnUse"><path d="M0 3.5h8" stroke="#3f5a68" stroke-width="1.1" opacity=".5"/></pattern>
         <pattern id="sky" width="8" height="9" patternUnits="userSpaceOnUse"><path d="M0 4.5h8" stroke="#14213d" stroke-width="1" opacity=".12"/></pattern>
@@ -50,40 +50,80 @@
         <clipPath id="above"><rect x="0" y="0" width="1440" height="176"/></clipPath>
       </defs>
       <rect width="1440" height="176" fill="url(#sky)" mask="url(#skymask)"/>
-      <g clip-path="url(#above)"><circle class="sun" cx="1000" cy="128" r="96" fill="#e2632a"/><g class="sun"><rect x="904" y="160" width="192" height="64" fill="url(#sunhatch)" clip-path="url(#sunclip)"/></g></g>
+      <g clip-path="url(#above)"><g class="sunrise"><g class="sun"><circle cx="1000" cy="128" r="96" fill="#e2632a"/><rect x="904" y="160" width="192" height="64" fill="url(#sunhatch)" clip-path="url(#sunclip)"/></g></g></g>
+      <g class="birds" stroke="#14213d" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <path class="bird" d="M1120 44 q8 -8 16 0 q8 -8 16 0"/>
+        <path class="bird b2" d="M1160 66 q6 -6 12 0 q6 -6 12 0"/>
+        <path class="bird b3" d="M1092 74 q5 -5 10 0 q5 -5 10 0"/>
+      </g>
       <path fill="#1e2c37" d="M0 170 C70 160 120 150 170 154 S250 142 300 152 380 146 430 156 L520 160 C560 150 610 144 660 152 L760 158 900 156 C960 146 1010 142 1060 150 S1180 144 1230 156 1340 152 1440 158 V184 H0Z"/>
-      
+      <g class="school">
+        <g fill="#1e2c37">
+          <rect x="680" y="128" width="62" height="32"/><rect x="818" y="128" width="62" height="32"/>
+          <rect x="740" y="110" width="80" height="50"/><path d="M732 112 L780 88 L828 112Z"/>
+          <rect x="770" y="68" width="20" height="26"/><path d="M765 70 L780 56 L795 70Z"/>
+        </g>
+        <g fill="#f6c590" opacity=".85">
+          <rect x="690" y="137" width="8" height="10"/><rect x="706" y="137" width="8" height="10"/><rect x="722" y="137" width="8" height="10"/>
+          <rect x="830" y="137" width="8" height="10"/><rect x="846" y="137" width="8" height="10"/><rect x="862" y="137" width="8" height="10"/>
+          <rect x="752" y="122" width="10" height="12"/><rect x="798" y="122" width="10" height="12"/><path d="M772 160 v-16 a8 8 0 0 1 16 0 v16Z"/>
+          <rect x="776" y="74" width="8" height="9"/>
+        </g>
+        <path d="M780 57 V30" stroke="#1e2c37" stroke-width="2"/>
+        <path class="flag" d="M781 31 h24 l-5 6 l5 6 h-24Z" fill="#e2632a"/>
+      </g>
       <rect x="0" y="182" width="1440" height="278" fill="#a9bcc2"/>
       <rect x="0" y="182" width="1440" height="278" fill="url(#water)"/>
+      <path d="M690 190 h180 M710 198 h140 M735 206 h90" stroke="#1e2c37" stroke-width="2" opacity=".25" stroke-linecap="round"/>
       <g stroke="#f08a52" stroke-width="3" stroke-linecap="round">
         <path class="glint" d="M915 202 h170"/>
-        <path class="glint" d="M940 222 h120" opacity=".85"/>
-        <path class="glint" d="M965 242 h70" opacity=".7"/>
-        <path class="glint" d="M978 262 h44" opacity=".55"/>
+        <path class="glint g2" d="M940 222 h120" opacity=".85"/>
+        <path class="glint g3" d="M965 242 h70" opacity=".7"/>
+        <path class="glint g4" d="M978 262 h44" opacity=".55"/>
       </g>
       <g fill="#1e2c37"><path d="M1250 210 v-96 M1296 204 v-74" stroke="#1e2c37" stroke-width="5"/><ellipse cx="1250" cy="110" rx="38" ry="13"/><ellipse cx="1240" cy="98" rx="24" ry="9"/><ellipse cx="1296" cy="128" rx="26" ry="9"/><ellipse cx="1304" cy="119" rx="15" ry="6"/></g>
-      <g class="boat"><g transform="translate(620 290)">
+      <g class="boat"><g class="bob"><g transform="translate(620 300)">
         <path d="M-96 22 Q0 46 102 22 L88 36 Q0 56 -84 36Z" fill="#14213d"/>
         <path d="M-4 22 V-66 L54 -58 L50 16Z" fill="#14213d"/>
         <path d="M-4 22 V-74" stroke="#14213d" stroke-width="4"/>
         <path d="M-80 52 Q0 66 86 52" stroke="#3f5a68" stroke-width="2" fill="none" opacity=".6"/>
         <path d="M-110 40 h-90 M-104 50 h-130" stroke="#3f5a68" stroke-width="2" stroke-linecap="round" opacity=".55"/>
-      </g></g>
+      </g></g></g>
     </svg>
   </header>
 
   <main id="main">
+    <section class="band band-bank band-tight" aria-label="The school in numbers">
+      <ul class="facts wrap">
+        <li><span class="fig">2009</span><span>Founded, teaching in Kuliarchar</span></li>
+        <li><span class="fig">500+</span><span>Students</span></li>
+        <li><span class="fig">50</span><span>Teachers</span></li>
+        <li><span class="fig">Cambridge</span><span>Exams our students sit</span></li>
+      </ul>
+    </section>
+
+    <section class="band band-dawn" aria-labelledby="cur-h">
+      <div class="wrap">
+        <h2 id="cur-h" class="reveal">Two curricula, one campus</h2>
+        <p class="lede reveal">Families here used to send children to Dhaka or abroad for these curricula. We teach both in Kuliarchar, so children study them and still come home every evening.</p>
+        <div class="curricula">
+          <article class="reveal"><svg class="ico" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 11c-4-3-10-3-15-2v21c5-1 11-1 15 2 4-3 10-3 15-2V9c-5-1-11-1-15 2Zm0 0v21"/></svg><h3>British curriculum</h3><p>Students follow the British curriculum and sit Cambridge exams. Universities around the world recognise Cambridge qualifications.</p></article>
+          <article class="reveal"><svg class="ico" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 5l3 7 4-2-1 8 5-4 1 4 4-1-3 7 2 2-9 4 1 4-7-1-7 1 1-4-9-4 2-2-3-7 4 1 1-4 5 4-1-8 4 2Z M20 26v10"/></svg><h3>Canadian curriculum</h3><p>We also teach a Canadian curriculum, a strong choice for families thinking about study in Canada.</p></article>
+        </div>
+        <p class="note reveal">Ask us which classes each curriculum covers: <a href="tel:+8801715199377">01715 199 377</a>.</p>
+      </div>
+    </section>
+
     <section class="band band-water" aria-labelledby="aims-h">
       <div class="wrap split">
         <div>
-          <h2 id="aims-h">What we aim for</h2>
-          <p class="lede">Families here used to send children to Dhaka or abroad for British or Canadian curricula. We teach both in Kuliarchar, so children study them and still come home every evening.</p>
-          <p class="fact">More than 500 students and 50 teachers.</p>
+          <h2 id="aims-h" class="reveal">What we aim for</h2>
+          <p class="lede reveal">Exams matter, and so does the kind of person a child becomes. These three aims shape our teaching.</p>
         </div>
         <ul class="aims">
-          <li><h3>Curiosity</h3><p>We want students to keep asking questions, at school and after it.</p></li>
-          <li><h3>Critical thinking</h3><p>We teach students to weigh evidence and argue a case with reasons.</p></li>
-          <li><h3>Character</h3><p>The open book on our crest reads “Truth”. We hold students to honesty and responsibility as firmly as to their grades.</p></li>
+          <li class="reveal"><h3><svg class="ico" viewBox="0 0 40 40" aria-hidden="true"><circle cx="17" cy="17" r="10"/><path d="M24.5 24.5L34 34M14 14.5a3.2 3.2 0 1 1 4.4 3c-1 .5-1.4 1.2-1.4 2.2M17 22.5v.4"/></svg>Curiosity</h3><p>We want students to keep asking questions, at school and after it.</p></li>
+          <li class="reveal"><h3><svg class="ico" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 6v28M12 34h16M8 11h24M8 11l-5 11h10Zm24 0l-5 11h10Z"/></svg>Critical thinking</h3><p>We teach students to weigh evidence and argue a case with reasons.</p></li>
+          <li class="reveal"><h3><svg class="ico" viewBox="0 0 40 40" aria-hidden="true"><path d="M8 8h24v12c0 7-6 11-12 13-6-2-12-6-12-13Z"/><path d="M13 16c2-1 5-1 7 1 2-2 5-2 7-1v8c-2-1-5-1-7 1-2-2-5-2-7-1Z"/></svg>Character</h3><p>The open book on our crest reads “Truth”. We hold students to honesty and responsibility as firmly as to their grades.</p></li>
         </ul>
       </div>
     </section>
@@ -102,6 +142,17 @@
           </ul>
           <a class="on-dark-link" href="board.html">See the principal and all seven board members</a>
         </div>
+      </div>
+    </section>
+
+    <section class="band band-water" aria-labelledby="enrol-h">
+      <div class="wrap">
+        <h2 id="enrol-h" class="reveal">How to enrol your child</h2>
+        <ol class="steps">
+          <li class="reveal"><h3>Call us</h3><p>Ring <a href="tel:+8801715199377">01715 199 377</a> and tell us your child’s age and current class.</p></li>
+          <li class="reveal"><h3>Visit the campus</h3><p>Come to Khidirpur, see the school for yourself and ask your questions.</p></li>
+          <li class="reveal"><h3>Apply for a place</h3><p>We explain the admission steps for your child’s class and help you through them.</p></li>
+        </ol>
       </div>
     </section>
 
