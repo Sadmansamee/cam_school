@@ -237,3 +237,38 @@ p { text-wrap: pretty; }
 }
 
 @media (prefers-reduced-motion: reduce) { .scene .boat { animation: none; } }
+
+/* ---------- polish: shorelines between bands, panels, accents ---------- */
+main .band { position: relative; }
+main .band::before {
+  content: ""; position: absolute; left: 0; right: 0; top: -26px; height: 28px;
+  background: inherit; pointer-events: none;
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 28' preserveAspectRatio='none'%3E%3Cpath d='M0 28V16C120 6 240 4 360 10s240 16 360 12 240-18 360-18 240 8 360 14v8Z'/%3E%3C/svg%3E") center / 100% 100% no-repeat;
+          mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 28' preserveAspectRatio='none'%3E%3Cpath d='M0 28V16C120 6 240 4 360 10s240 16 360 12 240-18 360-18 240 8 360 14v8Z'/%3E%3C/svg%3E") center / 100% 100% no-repeat;
+}
+.band h2::after { content: ""; display: block; width: 56px; height: 4px; border-radius: 2px; background: var(--sun); margin-top: var(--s4); }
+
+.facts .fig { font-size: clamp(2.2rem, 1.4rem + 2.6vw, 3.6rem); }
+
+.curricula article { border-top: 0; padding: var(--s6); border-radius: 10px; position: relative; overflow: hidden; }
+.curricula article:first-child { background: var(--bank); color: var(--on-bank); }
+.curricula article:first-child p { color: var(--on-bank-2); }
+.curricula article:first-child .ico { stroke: #f6c590; }
+.curricula article:last-child { background: var(--dawn-2); box-shadow: inset 0 0 0 1px var(--rule); }
+.curricula .ico { width: 64px; height: 64px; stroke-width: 1.6; }
+.curricula article::after { content: ""; position: absolute; right: -60px; bottom: -60px; width: 180px; height: 180px; border-radius: 50%; background: var(--sun); opacity: .14; }
+.curricula h3 { font-size: clamp(1.5rem, 1.2rem + 1vw, 2rem); }
+
+.steps { position: relative; }
+@media (min-width: 861px) {
+  .steps li { border-top: 0; padding-top: 0; }
+  .steps::before { content: ""; position: absolute; left: 22px; right: calc((100% - 2 * var(--s6)) / 3 - 22px); top: 22px; border-top: 2px dashed var(--sun); opacity: .5; }
+  .steps li { position: relative; }
+  .steps li::before { position: relative; z-index: 1; box-shadow: 0 0 0 6px var(--water); }
+}
+
+.aims li { transition: background .2s var(--ease); }
+@media (hover: hover) { .aims li:hover { background: rgba(255,255,255,.35); } }
+.curricula article > * { position: relative; z-index: 1; }
+.curricula article:first-child::after { opacity: .3; }
+@media (max-width: 640px) { .curricula article { padding: var(--s5); } .curricula article::after { width: 120px; height: 120px; right: -40px; bottom: -40px; } }
