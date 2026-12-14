@@ -272,3 +272,4 @@ main .band::before {
 .curricula article > * { position: relative; z-index: 1; }
 .curricula article:first-child::after { opacity: .3; }
 @media (max-width: 640px) { .curricula article { padding: var(--s5); } .curricula article::after { width: 120px; height: 120px; right: -40px; bottom: -40px; } }
+.aims li { padding-inline: var(--s3); margin-inline: calc(-1 * var(--s3)); border-radius: 6px; }
